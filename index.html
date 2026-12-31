@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本旅遊日文實戰室</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">あ</div>
+        <div>
+          <h1 id="course-title">日本旅遊日文實戰室</h1>
+          <p id="course-subtitle">男聲語音 × 情境對話 × 盲聽實戰</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="speed-group" aria-label="語速調整">
+          <button type="button" class="speed-btn" data-speed="0.75">0.75x 慢速</button>
+          <button type="button" class="speed-btn" data-speed="0.9">0.9x 稍慢</button>
+          <button type="button" class="speed-btn active" data-speed="1">1.0x 正常</button>
+        </div>
+        <button type="button" id="toggle-romaji" class="pill-btn active">顯示羅馬拼音</button>
+        <button type="button" id="toggle-theme" class="pill-btn">🌙 深色</button>
+        <span id="progress-pill" class="progress-pill">已練熟 0 / 1 課</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="課程目錄">
+      <div class="sidebar-title">旅遊情境路線</div>
+      <div id="sidebar-nav"></div>
+    </aside>
+
+    <section class="main-card">
+      <div id="lesson-view"></div>
+      <div id="status-bar" class="status-bar"></div>
+    </section>
+  </main>
+
+  <script src="./data/lessons.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
