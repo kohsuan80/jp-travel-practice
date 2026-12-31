@@ -98,7 +98,7 @@ window.JP_COURSE = {
               audio: "audio/l4_s1_clerk_time.mp3"
             }
           ],
-          tip: "櫃檯問「おなまえ（名字）」時，直接遞上護照說「ぱすぽーと です。おねがいします。」是最不會出錯的旅遊絕招！常用時間速記：3點＝さんじ、4點＝よじ、5點＝ごじ、6點＝ろくじ、7點＝しちじ、8點＝はちじ，後面加「ごろ です」就是「大概幾點」！",
+          tip: `櫃檯問 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s1_kw_onamae.mp3">🔊 おなまえ</button>（名字）時，直接遞上護照說 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s1_user_passport.mp3">🔊 ぱすぽーと です。おねがいします。</button> 是最不會出錯的旅遊絕招！常用時間速記：3點＝<button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_sanji.mp3">🔊 さんじ</button>、4點＝<button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_yoji.mp3">🔊 よじ</button>、5點＝<button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_goji.mp3">🔊 ごじ</button>、6點＝<button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_rokuji.mp3">🔊 ろくじ</button>、7點＝<button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_shichiji.mp3">🔊 しちじ</button>、8點＝<button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_hachiji.mp3">🔊 はちじ</button>，後面加 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_gorodesu.mp3">🔊 ごろ です</button> 就是「大概幾點」！`,
           roleplay: [
             {
               scene: "中午 12 點你推著行李箱來到飯店大廳，還沒到下午 3 點入住時間。走到櫃檯前，你先主動開口說：",
@@ -279,7 +279,7 @@ window.JP_COURSE = {
               audio: "audio/l4_s2_clerk_key.mp3"
             }
           ],
-          tip: "日本飯店 Check-in 流程超固定：看護照（ぱすぽーと）→ 簽名（さいん）→ 拿房卡（かーどきー）。如果早上已經先寄放行李，順口補一句「にもつ を あずけて います」並遞出號碼牌，有些飯店已經先幫你把行李送進房間了喔！",
+          tip: `日本飯店 Check-in 流程超固定：看護照 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s2_kw_passport.mp3">🔊 ぱすぽーと</button> → 簽名 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s2_kw_sign.mp3">🔊 さいん</button> → 拿房卡 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s2_kw_cardkey.mp3">🔊 かーどきー</button>。如果早上已經先寄放行李，順口補一句 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s2_user_leftbag.mp3">🔊 にもつ を あずけて います</button> 並遞出號碼牌，有些飯店已經先幫你把行李送進房間了喔！`,
           roleplay: [
             {
               scene: "傍晚 6 點你回到飯店準備辦理入住，走到櫃檯說「ちぇっくいん、おねがいします」後，櫃檯對你說：",
@@ -418,7 +418,7 @@ window.JP_COURSE = {
               audio: "audio/l4_s3_user_charger.mp3"
             }
           ],
-          tip: "日本很多商務飯店連住時預設「不進房打掃，只把新毛巾掛在門把上」。聽到「おそうじ（打掃）」時，不需要就說萬用句「おそうじ は だいじょうぶ です」。萬一不小心被反鎖在門外，走到櫃檯說「かぎ を へや に わすれました」，報房號就會馬上幫你開門！",
+          tip: `日本很多商務飯店連住時預設「不進房打掃，只把新毛巾掛在門把上」。聽到 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s3_kw_soji.mp3">🔊 おそうじ</button>（打掃）時，不需要就說萬用句 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s3_user_nosoji.mp3">🔊 おそうじ は だいじょうぶ です</button>。萬一不小心被反鎖在門外，走到櫃檯說 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s3_user_lockout.mp3">🔊 かぎ を へや に わすれました</button>，報房號就會馬上幫你開門！`,
           roleplay: [
             {
               scene: "你在飯店連住三晚，辦理入住或經過櫃檯時，櫃檯人員問你：",
@@ -551,7 +551,7 @@ window.JP_COURSE = {
               audio: "audio/l4_s4_clerk_bye.mp3"
             }
           ],
-          tip: "最後一天搭晚班機時，退房後幾乎所有日本飯店都免費讓你寄放行李到傍晚！把「きょう の ゆうがた まで（到今天傍晚）＋ にもつ を あずけても いいですか？」記起來，最後一天也能輕鬆逛街；傍晚回來遞出號碼牌說「にもつ を とりに きました」就能帥氣領行李去機場！",
+          tip: `最後一天搭晚班機時，退房後幾乎所有日本飯店都免費讓你寄放行李到傍晚！把 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_yugata_made.mp3">🔊 きょう の ゆうがた まで</button>（到今天傍晚）＋ <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_azuketemo.mp3">🔊 にもつ を あずけても いいですか？</button> 記起來，最後一天也能輕鬆逛街；傍晚回來遞出號碼牌說 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l4_s4_user_pickup.mp3">🔊 にもつ を とりに きました</button> 就能帥氣領行李去機場！`,
           roleplay: [
             {
               scene: "最後一天早上 10 點你拿著房卡走到櫃檯，說完「ちぇっくあうと、おねがいします」後，櫃檯對你說：",
@@ -707,7 +707,7 @@ window.JP_COURSE = {
               audio: "audio/l2_s1_user_this.mp3"
             }
           ],
-          tip: "4人去日本玩一定要記住這兩個數字發音：4個人是「よにん」（不是 しにん），點4份／4杯是「よっつ」！日本居酒屋文化是坐下來會先點一輪飲料，再慢慢看菜單點串燒或下酒菜喔！",
+          tip: `4人去日本玩一定要記住這兩個數字發音：4個人是 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_yonin.mp3">🔊 よにん</button>（不是 しにん），點4份／4杯是 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_yottsu.mp3">🔊 よっつ</button>！日本居酒屋文化是坐下來會先點一輪飲料，再慢慢看菜單點串燒或下酒菜喔！`,
           roleplay: [
             {
               scene: "你們4個朋友晚上走到一間熱鬧的居酒屋，拉開門，店員熱情地迎上來說：",
@@ -894,7 +894,7 @@ window.JP_COURSE = {
               audio: "audio/l3_s1_user_dinein.mp3"
             }
           ],
-          tip: "日本星巴克（簡稱 スタバ / すたば）因為內用 10%、外帶 8% 稅率不同，店員一定會問內用還是外帶！只要記住「おもちかえり（外帶）」跟「てんない（內用）」，後面加上「で おねがいします」就百發百中！",
+          tip: `日本星巴克（簡稱 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_sutaba.mp3">🔊 スタバ（すたば）</button>）因為內用 10%、外帶 8% 稅率不同，店員一定會問內用還是外帶！只要記住 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l3_s1_kw_takeout.mp3">🔊 おもちかえり</button>（外帶）跟 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_tennai.mp3">🔊 てんない</button>（內用），後面加上 <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_de_onegaishimasu.mp3">🔊 で おねがいします</button> 就百發百中！`,
           roleplay: [
             {
               scene: "你在日本星巴克櫃檯點了一杯拿鐵（ラテ），店員笑著問你：",
@@ -1008,7 +1008,7 @@ window.JP_COURSE = {
               audio: "audio/l1_s1_ans_no.mp3"
             }
           ],
-          tip: "日本店員結帳講話通常很快，不用每個字都聽懂！只要耳朵捕捉到「ふくろ / ぶくろ」，就知道在問袋子。回答「おねがいします」（要）或「だいじょうぶです」（不用），這兩句全旅遊都通用！",
+          tip: `日本店員結帳講話通常很快，不用每個字都聽懂！只要耳朵捕捉到 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l1_s1_keyword.mp3">🔊 ふくろ</button> / <button type="button" class="tip-jp-btn" data-tip-audio="audio/tip_bukuro.mp3">🔊 ぶくろ</button>，就知道在問袋子。回答 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l1_s1_ans_yes.mp3">🔊 おねがいします</button>（要）或 <button type="button" class="tip-jp-btn" data-tip-audio="audio/l1_s1_ans_no.mp3">🔊 だいじょうぶです</button>（不用），這兩句全旅遊都通用！`,
           roleplay: [
             {
               scene: "你拿著一瓶綠茶和飯糰走到收銀台，店員刷完條碼後對你說了一句話：",

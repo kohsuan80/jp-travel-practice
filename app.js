@@ -108,6 +108,10 @@
       btn.classList.toggle("looping", isLoop);
       btn.textContent = isLoop ? "⏹ 停止循環" : "🔁 循環跟唸";
     });
+    document.querySelectorAll("[data-tip-key]").forEach((btn) => {
+      const key = btn.getAttribute("data-tip-key");
+      btn.classList.toggle("playing", key === playingKey);
+    });
   }
 
   function playSrc(src, key, { loop = false, onFinish = null } = {}) {
@@ -373,7 +377,7 @@
 
       ${
         lesson.tip
-          ? `<div class="section"><div class="tip-box"><strong>💡 老師小筆記</strong>${lesson.tip}</div></div>`
+          ? `<div class="section"><div class="tip-box"><strong>💡 老師小筆記 <span class="tip-hint">點擊日文詞即可聽發音</span></strong><div>${lesson.tip}</div></div></div>`
           : ""
       }
     `;
@@ -526,6 +530,16 @@
         } else {
           playSrc(src, key, { loop: true });
         }
+      });
+    });
+
+    container.querySelectorAll("[data-tip-audio]").forEach((btn, idx) => {
+      const key = "tip-" + idx;
+      btn.setAttribute("data-tip-key", key);
+      btn.addEventListener("click", () => {
+        const src = btn.getAttribute("data-tip-audio");
+        playAllQueue = null;
+        playSrc(src, key, { loop: false });
       });
     });
 
