@@ -200,7 +200,19 @@ button {
 }
 
 .scenario-group {
-  margin-bottom: 12px;
+  margin-bottom: 6px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+
+.scenario-group.has-active > .scenario-head {
+  color: var(--primary);
+}
+
+.scenario-group.open {
+  background: var(--surface-soft);
+  border-color: var(--border);
+  padding-bottom: 6px;
 }
 
 .scenario-group:last-child {
@@ -208,28 +220,69 @@ button {
 }
 
 .scenario-head {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text);
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 8px;
+  padding: 9px 10px;
+  border-radius: 10px;
   font-size: 14px;
   font-weight: 700;
+  text-align: left;
+  transition: background 0.15s ease;
 }
 
-.scenario-jp {
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--text-muted);
+.scenario-head:hover {
+  background: var(--surface-soft);
+}
+
+.scenario-group.open .scenario-head:hover {
+  background: transparent;
+}
+
+.scenario-meta {
   margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.scenario-count {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.scenario-chevron {
+  font-size: 11px;
+  color: var(--text-muted);
+  transition: transform 0.18s ease;
+  display: inline-block;
+}
+
+.scenario-group.open .scenario-chevron {
+  transform: rotate(90deg);
+  color: var(--primary);
 }
 
 .lesson-list {
   list-style: none;
-  margin: 4px 0 0;
+  margin: 2px 6px 0;
   padding: 0;
-  display: flex;
+  display: none;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
+}
+
+.scenario-group.open .lesson-list {
+  display: flex;
 }
 
 .lesson-nav-btn {

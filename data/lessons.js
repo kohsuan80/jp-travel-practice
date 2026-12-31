@@ -6,7 +6,7 @@ window.JP_COURSE = {
     {
       id: "hotel",
       icon: "🏨",
-      title: "飯店住宿全攻略",
+      title: "飯店住宿",
       jpTitle: "ほてる",
       description: "從提早寄放行李、辦理入住、房內需求求助到退房再寄放，一次全包！",
       lessons: [

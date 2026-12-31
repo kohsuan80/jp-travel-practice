@@ -9,6 +9,7 @@
     showRomaji: true,
     theme: "light",
     mastered: {},
+    expanded: {},
     quizIndex: 0,
     quizRevealed: false,
     quizSelected: null,
@@ -231,13 +232,33 @@
     const nav = document.getElementById("sidebar-nav");
     nav.innerHTML = "";
 
-    course.scenarios.forEach((sc) => {
-      const group = document.createElement("div");
-      group.className = "scenario-group";
+    const activeFound = findLesson(state.lessonId);
+    const activeLessonId = activeFound ? activeFound.lesson.id : null;
 
-      const head = document.createElement("div");
+    course.scenarios.forEach((sc) => {
+      const isOpen = Boolean(state.expanded[sc.id]);
+      const hasActive = sc.lessons.some((l) => l.id === activeLessonId);
+      const readyCount = sc.lessons.filter((l) => l.status === "ready").length;
+
+      const group = document.createElement("div");
+      group.className = "scenario-group" + (isOpen ? " open" : "") + (hasActive ? " has-active" : "");
+
+      const head = document.createElement("button");
+      head.type = "button";
       head.className = "scenario-head";
-      head.innerHTML = `<span>${sc.icon}</span><span>${sc.title}</span><span class="scenario-jp">${sc.jpTitle}</span>`;
+      head.setAttribute("aria-expanded", String(isOpen));
+      head.innerHTML = `
+        <span>${sc.icon}</span>
+        <span>${sc.title}</span>
+        <span class="scenario-meta">
+          <span class="scenario-count">${readyCount > 0 ? `${readyCount} 課` : "待解鎖"}</span>
+          <span class="scenario-chevron">▸</span>
+        </span>
+      `;
+      head.addEventListener("click", () => {
+        state.expanded[sc.id] = !state.expanded[sc.id];
+        renderSidebar();
+      });
       group.appendChild(head);
 
       const ul = document.createElement("ul");
@@ -250,7 +271,7 @@
         btn.className = "lesson-nav-btn";
         const isReady = ls.status === "ready";
         if (!isReady) btn.disabled = true;
-        if (ls.id === state.lessonId) btn.classList.add("active");
+        if (ls.id === activeLessonId) btn.classList.add("active");
 
         const badge = isReady
           ? state.mastered[ls.id]
@@ -263,6 +284,7 @@
           btn.addEventListener("click", () => {
             stopAudio(true);
             state.lessonId = ls.id;
+            state.expanded[sc.id] = true;
             state.mode = "study";
             state.quizIndex = 0;
             state.quizRevealed = false;
